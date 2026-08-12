@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+    <meta>
+        <filters directoryPatterns="" filePatterns="\QnewProject.xpr\E" positiveFilePatterns="" showHiddenFiles="false"/>
+        <options/>
+    </meta>
+    <projectTree name="midmm23_webentwicklung.xpr">
+        <folder path="css/"/>
+        <folder path="img/"/>
+        <file name="index.html"/>
+        <file name="js/index.js"/>
+        <file name="menschen.html"/>
+        <file name="js/menschen.js"/>
+        <file name="spieler.html"/>
+        <file name="js/spieler.js"/>
+        <file name="stadien.html"/>
+        <file name="js/stadien.js"/>
+    </projectTree>
+</project>
